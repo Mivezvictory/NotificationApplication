@@ -1,45 +1,39 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Api\\Notification.Api.csproj": {}
+    "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Api/Notification.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Api\\Notification.Api.csproj": {
+    "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Api/Notification.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Api\\Notification.Api.csproj",
+        "projectUniqueName": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Api/Notification.Api.csproj",
         "projectName": "Notification.Api",
-        "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Api\\Notification.Api.csproj",
-        "packagesPath": "C:\\Users\\viyakoregha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Api\\obj\\",
+        "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Api/Notification.Api.csproj",
+        "packagesPath": "/Users/victoryiyakoregha/.nuget/packages/",
+        "outputPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Api/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\viyakoregha\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/victoryiyakoregha/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj": {
-                "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj"
+              "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj": {
+                "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj"
               },
-              "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Managers\\Notification.Managers.csproj": {
-                "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Managers\\Notification.Managers.csproj"
+              "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Managers/Notification.Managers.csproj": {
+                "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Managers/Notification.Managers.csproj"
               },
-              "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Services\\Notification.Services.csproj": {
-                "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Services\\Notification.Services.csproj"
+              "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Services/Notification.Services.csproj": {
+                "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Services/Notification.Services.csproj"
               }
             }
           }
@@ -53,8 +47,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -78,32 +71,26 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.412/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj": {
+    "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj",
+        "projectUniqueName": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj",
         "projectName": "Notification.Core",
-        "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj",
-        "packagesPath": "C:\\Users\\viyakoregha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\obj\\",
+        "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj",
+        "packagesPath": "/Users/victoryiyakoregha/.nuget/packages/",
+        "outputPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\viyakoregha\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/victoryiyakoregha/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -121,8 +108,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -143,40 +129,34 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.412/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Managers\\Notification.Managers.csproj": {
+    "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Managers/Notification.Managers.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Managers\\Notification.Managers.csproj",
+        "projectUniqueName": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Managers/Notification.Managers.csproj",
         "projectName": "Notification.Managers",
-        "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Managers\\Notification.Managers.csproj",
-        "packagesPath": "C:\\Users\\viyakoregha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Managers\\obj\\",
+        "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Managers/Notification.Managers.csproj",
+        "packagesPath": "/Users/victoryiyakoregha/.nuget/packages/",
+        "outputPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Managers/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\viyakoregha\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/victoryiyakoregha/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj": {
-                "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj"
+              "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj": {
+                "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj"
               }
             }
           }
@@ -190,8 +170,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -212,40 +191,34 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.412/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Services\\Notification.Services.csproj": {
+    "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Services/Notification.Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Services\\Notification.Services.csproj",
+        "projectUniqueName": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Services/Notification.Services.csproj",
         "projectName": "Notification.Services",
-        "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Services\\Notification.Services.csproj",
-        "packagesPath": "C:\\Users\\viyakoregha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Services\\obj\\",
+        "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Services/Notification.Services.csproj",
+        "packagesPath": "/Users/victoryiyakoregha/.nuget/packages/",
+        "outputPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Services/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\viyakoregha\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/victoryiyakoregha/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj": {
-                "projectPath": "C:\\Users\\viyakoregha\\Documents\\programming\\Learning about things\\NotificationApplication\\NotificationSolution\\Notification.Core\\Notification.Core.csproj"
+              "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj": {
+                "projectPath": "/Users/victoryiyakoregha/Programming/NotificationsApplication/NotificationApplication/NotificationSolution/Notification.Core/Notification.Core.csproj"
               }
             }
           }
@@ -259,8 +232,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -281,7 +253,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.412/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
